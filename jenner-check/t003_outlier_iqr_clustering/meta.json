@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_outlier_iqr_clustering",
+  "source_file": "review/ASSESMENT FINAL.sas",
+  "source_blob_sha": "67da4028c62b54a7f53f96ae889c3241b7ed2489",
+  "source_commit": "737baeffbaf9153a9aece345eabd15023414898d",
+  "notes": "The repo's IQR outlier-removal chain (lines 98-116: PROC UNIVARIATE quartiles -> CALL SYMPUT bounds -> filter) followed by its PROC FASTCLUS clustering on Price/Annual_Income (lines 133-139), unchanged. Inline DATALINES sample of 20 rows (including one clear high-Price outlier) stands in for the 23,906-row import; filter correctly drops 2 rows (20 -> 18) in the captured run."
+}

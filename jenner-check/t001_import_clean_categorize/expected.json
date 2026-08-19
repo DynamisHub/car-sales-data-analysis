@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T10:20:00Z",
+  "_captured_run_id": "r_c247a4bbbabc4635be3207d7e52d54e0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 1 duplicate observations were deleted.",
+    "NOTE: Wrote work.CarSales (10 rows, 16 columns).",
+    "NOTE: PROC CONTENTS completed: 10 observations, 16 variables",
+    "NOTE: PROC PRINT completed: 10 observations printed, 16 variables",
+    "NOTE: PROC PRINT completed: 10 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

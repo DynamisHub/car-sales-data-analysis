@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T10:20:00Z",
+  "_captured_run_id": "r_8826f6bb9aa7414491ed37a41d9438e2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.CarSales (10 rows, 3 columns).",
+    "NOTE: PROC SGPLOT data=work.CarSales",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

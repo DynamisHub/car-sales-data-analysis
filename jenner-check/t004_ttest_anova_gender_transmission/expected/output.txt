@@ -1,0 +1,77 @@
+                              The TTEST Procedure                              
+                               Variable:  Price                                
+
+Gender             N        Mean     Std Dev    Std Err     Minimum     Maximum
+----------  --------  ----------  ----------  ---------  ----------  ----------
+Female            10  24100.0000  11249.1975  3557.3086   9000.0000  46000.0000
+Male              10  29400.0000  20685.2067  6541.2367  12000.0000  82000.0000
+Diff (1-2)            -5300.0000                                               
+
+Gender      Lower CL Mean        Mean  Upper CL Mean  Lower CL Std Dev     Std Dev  Upper CL Std Dev
+----------  -------------  ----------  -------------  ----------------  ----------  ----------------
+Female         16052.8089  24100.0000     32147.1911         7737.5941  11249.1975        20536.6495
+Male           14602.6945  29400.0000     44197.3055        14228.0135  20685.2067        37763.1240
+Diff (1-2)    -20943.3676  -5300.0000     10343.3676        12580.6919  16649.6580        24621.9227
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -0.71    0.4857
+Satterthwaite  Unequal        13.9     -0.71    0.4884
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      3.38    0.0840
+
+                               The TTEST Procedure                               
+                                Variable:  Price                                 
+
+Transmission         N        Mean     Std Dev    Std Err     Minimum     Maximum
+------------  --------  ----------  ----------  ---------  ----------  ----------
+Auto                11  26318.1818  11489.7187  3464.2805   9000.0000  46000.0000
+Manual               9  27277.7778  21810.4205  7270.1402  12000.0000  82000.0000
+Diff (1-2)               -959.5960                                               
+
+Transmission  Lower CL Mean        Mean  Upper CL Mean  Lower CL Std Dev     Std Dev  Upper CL Std Dev
+------------  -------------  ----------  -------------  ----------------  ----------  ----------------
+Auto             18599.2837  26318.1818     34037.0799         8028.0623  11489.7187        20163.6928
+Manual           10512.8045  27277.7778     44042.7511        14732.0020  21810.4205        41783.7686
+Diff (1-2)      -16894.4223   -959.5960     14975.2304        12750.8521  16874.8530        24954.9466
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -0.13    0.9007
+Satterthwaite  Unequal        11.6     -0.12    0.9072
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      3.60    0.0619
+
+
+        The ANOVA Procedure        
+      Class Level Information      
+
+Class           Levels  Values     
+------------  --------  -----------
+Gender               2  Female Male
+Transmission         2  Auto Manual
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+Dependent Variable: Price
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+Gender                   1  140450000.0000  140450000.0000       0.45     0.5107
+Transmission             1     900000.0000     900000.0000       0.00     0.9577
+Gender*Transmission      1   24066666.6667   24066666.6667       0.08     0.7842
+Error                   16 4964833333.3333  310302083.3333          .          .
+Corrected Total         19 5130250000.0000                          .          .
+
+R-Square: 0.0322  Root MSE: 17615.3934  Mean: 26750.0000
+
+

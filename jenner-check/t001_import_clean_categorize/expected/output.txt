@@ -1,0 +1,62 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.CarSales
+Observations:  10
+Variables:     16
+
+Variables (in creation order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -----
+  1  Car_id         Char     15          
+  2  Date           Char     10          
+  3  Customer_Name  Char     20          
+  4  Gender         Char     10          
+  5  Annual_Income   Num      8          
+  6  Dealer_Name    Char     40          
+  7  Company        Char     15          
+  8  Model          Char     20          
+  9  Engine         Char     30          
+ 10  Transmission   Char     10          
+ 11  Color          Char     15          
+ 12  Price           Num      8          
+ 13  Dealer_No      Char     15          
+ 14  Body_Style     Char     15          
+ 15  Phone           Num      8          
+ 16  Dealer_Region  Char     20          
+
+-------------------------------------------------------------------------------
+
+Total_Rows  Car_id_Non_Missing  Car_id_Missing  Customer_Name_Non_Missing  Customer_Name_Missing  Annual_Income_Non_Missing  Annual_Income_Missing  Price_Non_Missing  Price_Missing
+----------  ------------------  --------------  -------------------------  ---------------------  -------------------------  ---------------------  -----------------  -------------
+        10                  10               0                         10                      0                         10                      0                 10              0
+                                                   The First 10 Cars
+
+  Obs        Car_id      Date  Customer_Name  Gender  Annual_Income                          Dealer_Name     Company       Model                    Engine  Transmission       Color       Price   Dealer_No  Body_Style    Phone  Dealer_Region
+    1  C_CND_000001  1/2/2022  Geraldine      Male       $13,500.00  Buddy Storbeck's Diesel Service Inc  Ford        Expedition  Double Overhead Camshaft  Auto          Black       $26,000.00  06457-3834  SUV         8264678  Middletown
+    2  C_CND_000002  1/2/2022  Gia            Male     $1,480,000.0  C & M Motors Inc                     Dodge       Durango     Double Overhead Camshaft  Auto          Black       $19,000.00  60504-7114  SUV         6848189  Aurora
+    3  C_CND_000003  1/2/2022  Gianna         Male     $1,035,000.0  Capitol KIA                          Cadillac    Eldorado    Overhead Camshaft         Manual        Red         $31,500.00  38701-8047  Passenger   7298798  Greenville
+    4  C_CND_000004  1/2/2022  Giselle        Male       $13,500.00  Chrysler of Tri-Cities               Toyota      Celica      Overhead Camshaft         Manual        Pale White  $14,000.00  99301-3882  SUV         6257557  Pasco
+    5  C_CND_000005  1/2/2022  Grace          Male     $1,465,000.0  Chrysler Plymouth                    Acura       TL          Double Overhead Camshaft  Auto          Red         $24,500.00  53546-9427  Hatchback   7081483  Janesville
+    6  C_CND_000006  1/2/2022  Guadalupe      Male      $850,000.00  Classic Chevy                        Mitsubishi  Diamante    Overhead Camshaft         Manual        Pale White  $12,000.00  85257-3102  Hatchback   7315216  Scottsdale
+    7  C_CND_000007  1/2/2022  Hailey         Male     $1,600,000.0  Clay Johnson Auto Sales              Toyota      Corolla     Overhead Camshaft         Manual        Pale White  $14,000.00  78758-7841  Passenger   7727879  Austin
+    8  C_CND_000008  1/2/2022  Graham         Male       $13,500.00  U-Haul CO                            Mitsubishi  Galant      Double Overhead Camshaft  Auto          Pale White  $42,000.00  78758-7841  Passenger   6206512  Austin
+    9  C_CND_000009  1/2/2022  Naomi          Male      $815,000.00  Rabun Used Car Sales                 Chevrolet   Malibu      Overhead Camshaft         Manual        Pale White  $82,000.00  85257-3102  Hardtop     7194857  Pasco
+   10  C_CND_000010  1/2/2022  Grayson        Female     $13,500.00  Rabun Used Car Sales                 Ford        Escort      Double Overhead Camshaft  Auto          Pale White  $15,000.00  85257-3102  Passenger   7836892  Scottsdale
+
+                                               Price and Gender Category
+
+  Obs  Price_Category  Price  Gender
+    1  Med             26000  Male
+    2  Low             19000  Male
+    3  Med             31500  Male
+    4  Low             14000  Male
+    5  Med             24500  Male
+    6  Low             12000  Male
+    7  Low             14000  Male
+    8  Med             42000  Male
+    9  Hig             82000  Male
+   10  Low             15000  Female
+
