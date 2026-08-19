@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_clean_categorize",
+  "source_file": "review/ASSESMENT FINAL.sas",
+  "source_blob_sha": "67da4028c62b54a7f53f96ae889c3241b7ed2489",
+  "source_commit": "737baeffbaf9153a9aece345eabd15023414898d",
+  "notes": "Import + nodupkey dedup + null-audit PROC SQL + Price_Category derivation + PROC PRINT, lines 9-68 of the source script; PROC IMPORT against the repo's Car_Sales.csv (23,906 rows, hardcoded /home/u63777748/... path) replaced with an inline DATALINES sample (10 unique rows + 1 duplicate row to exercise nodupkey) matching the CSV's real column schema."
+}

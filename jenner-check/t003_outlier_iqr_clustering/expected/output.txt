@@ -1,0 +1,56 @@
+                                      Basic Statistics for Price and Annual_Income
+
+                                                  The MEANS Procedure
+
+ Variable             N               Mean           Minimum             Maximum
+ -------------------------------------------------------------------------------
+ Price               18      23555.5555556      9000.0000000       46000.0000000
+ Annual_Income       18     592638.8888889     13500.0000000     1600000.0000000
+ -------------------------------------------------------------------------------
+
+                                      Basic Statistics for Price and Annual_Income
+
+
+                                                 The FASTCLUS Procedure                                                 
+                                    Replace=FULL  Radius=0  Maxclusters=3  Maxiter=1                                    
+
+                                                    Cluster Summary                                                     
+
+Cluster     Frequency        RMS Std   Maximum Distance        Nearest       Centroid
+                           Deviation          from Seed        Cluster       Distance
+--------------------------------------------------------------------------------
+1                   3     52452.7565         85156.8814              2    761505.9917
+2                   8    117601.0109        281653.9946              3    740015.6486
+3                   7      9398.5815         19000.0000              2    740015.6486
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+------------------------------------------------------------
+Price          10541.0805   10749.0633       0.0000       0.0000
+Annual_Income  558939.4055  116605.3172       0.9565      21.9770
+
+Overall R-Squared: 0.961286
+Pseudo F Statistic: 186.2275
+
+                                                     Cluster Means                                                      
+
+Cluster             Price  Annual_Income
+----------------------------------------
+1              19166.6667   1515000.0000
+2              22187.5000    753500.0000
+3              27000.0000     13500.0000
+
+                                      Basic Statistics for Price and Annual_Income
+
+
+  Obs        Car_id  Price  Annual_Income  CLUSTER       DISTANCE
+-----  ------------  -----  -------------  -------  -------------
+    1  C_CND_000001  26000          13500        3           1000
+    2  C_CND_000002  19000        1480000        1   35000.396823
+    3  C_CND_000003  31500        1035000        2  281653.994568
+    4  C_CND_000004  14000          13500        3          13000
+    5  C_CND_000005  24500        1465000        1   50283.639928
+
+... 13 more observations (showing 5 of 18)
+

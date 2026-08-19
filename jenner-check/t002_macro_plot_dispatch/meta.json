@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_plot_dispatch",
+  "source_file": "review/ASSESMENT FINAL.sas",
+  "source_blob_sha": "67da4028c62b54a7f53f96ae889c3241b7ed2489",
+  "source_commit": "737baeffbaf9153a9aece345eabd15023414898d",
+  "notes": "The repo's %generate_plot macro (lines 70-96), unchanged: %if %upcase(&plot_type)= dispatches to a HISTOGRAM or BOXPLOT proc sgplot branch. plot_type=BOXPLOT as in the source. Backing data is an inline DATALINES sample with the same Price/Price_Category columns the macro consumes, standing in for the 23,906-row imported CarSales set."
+}

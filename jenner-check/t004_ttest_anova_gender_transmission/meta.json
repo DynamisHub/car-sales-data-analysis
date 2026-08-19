@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_ttest_anova_gender_transmission",
+  "source_file": "review/ASSESMENT FINAL.sas",
+  "source_blob_sha": "67da4028c62b54a7f53f96ae889c3241b7ed2489",
+  "source_commit": "737baeffbaf9153a9aece345eabd15023414898d",
+  "notes": "The repo's two PROC TTEST calls (Price by Gender, Price by Transmission) and its PROC ANOVA (Price = Gender Transmission Gender*Transmission), lines 163-182, unchanged. Inline DATALINES sample of 20 rows with both Gender and Transmission levels represented stands in for the 23,906-row import."
+}
